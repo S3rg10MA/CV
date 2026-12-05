@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Currículum digital de Sergio Manrique: perfil, formación, habilidades y portafolio.">
+    <title>habilidades</title>
+    <link rel="stylesheet" href="CSS/fontawesome/css/all.min.css">
+    <link rel="stylesheet" href="CSS/Estilos.css">
+</head>
+<body class="vista-habilidades">
+    <a class="saltar-contenido" href="#contenido">Saltar al contenido</a>
+    <div class="pagina">
+
+        <div class="contenedor-principal">
+            <nav class="menu-lateral" aria-label="Navegación principal">
+                <a class="btn-menu" href="index.html"><i class="fa-solid fa-house" aria-hidden="true"></i><span>Inicio</span></a>
+                <a class="btn-menu" href="acerca.html"><i class="fa-solid fa-user" aria-hidden="true"></i><span>Acerca de mí</span></a>
+                <a class="btn-menu" href="formacion.html"><i class="fa-solid fa-graduation-cap" aria-hidden="true"></i><span>Formación</span></a>
+                <a class="btn-menu activo" href="habilidades.html" aria-current="page"><i class="fa-solid fa-gear" aria-hidden="true"></i><span>Habilidades</span></a>
+                <a class="btn-menu" href="portafolio.html"><i class="fa-solid fa-briefcase" aria-hidden="true"></i><span>Portafolio</span></a>
+            </nav>
+            <main id="contenido" class="habilidades-contenido">
+                <div class="tarjetas-habilidades">
+                    <article class="tarjeta">
+                        <div class="cabecera-habilidad habilidad-tecnica cabecera-con-imagen"><img src="Imagenes/JAVA.jpg"></div>
+                        <div class="contenido-tarjeta">
+                            <h2>Habilidades técnicas</h2>
+                            <p>Conocimientos que he desarrollado en mis prácticas y proyectos académicos.</p>
+                            <button class="btn-tarjeta" type="button" popovertarget="detalle-tecnico">Ver habilidades</button>
+                        </div>
+                    </article>
+                    <article class="tarjeta">
+                        <div class="cabecera-habilidad habilidad-ingles cabecera-con-imagen"><img src="Imagenes/ingles-vista-previa.png?v=2" alt="Vista previa del diploma de inglés"></div>
+                        <div class="contenido-tarjeta">
+                            <h2>Inglés</h2>
+                            <p>Cuento con un certificado de inglés como parte de mi formación.</p>
+                            <button class="btn-tarjeta" type="button" popovertarget="certificado-ingles">Ver certificado</button>
+                        </div>
+                    </article>
+                    <article class="tarjeta">
+                        <div class="cabecera-habilidad habilidad-figma cabecera-con-imagen"><img src="Imagenes/Figma.jpg"></div>
+                        <div class="contenido-tarjeta">
+                            <h2>Curso de Figma</h2>
+                            <p>Un acercamiento al diseño de interfaces que complementa mi formación en desarrollo.</p>
+                            <button class="btn-tarjeta" type="button" popovertarget="curso-figma">Ver curso</button>
+                        </div>
+                    </article>
+                </div>
+                
+            </main>
+        </div>
+    </div>
+
+    <div id="detalle-tecnico" class="ventana-acerca ventana-habilidad" popover="auto" role="dialog" aria-labelledby="titulo-detalle-tecnico">
+        <header class="cabecera-ventana">
+            <p>Habilidades técnicas</p>
+            <button type="button" class="cerrar-ventana" popovertarget="detalle-tecnico" popovertargetaction="hide" aria-label="Cerrar habilidades técnicas" autofocus><span aria-hidden="true">×</span></button>
+        </header>
+<div class="contenido-detalle-habilidad">
+                <h2 id="titulo-detalle-tecnico">Conocimientos que aplico</h2>
+                <dl class="lista-conocimientos">
+                    <dt>Java</dt><dd>Desarrollo de aplicaciones y resolución de problemas lógicos.</dd>
+                    <dt>PostgreSQL</dt><dd>Administración y organización de bases de datos.</dd>
+                    <dt>Redes</dt><dd>Configuración y prácticas de topologías con Cisco Packet Tracer.</dd>
+                    <dt>Interfaces</dt><dd>Creación de interfaces para proyectos académicos.</dd>
+                </dl>
+                <a class="btn-tarjeta" href="portafolio.html">Ir al portafolio</a>
+            </div>
+    </div>
+    <div id="certificado-ingles" class="ventana-acerca ventana-habilidad" popover="auto" role="dialog" aria-labelledby="titulo-certificado-ingles">
+        <header class="cabecera-ventana">
+            <p>Certificado de inglés</p>
+            <button type="button" class="cerrar-ventana" popovertarget="certificado-ingles" popovertargetaction="hide" aria-label="Cerrar certificado de inglés" autofocus><span aria-hidden="true">×</span></button>
+        </header>
+<div class="contenido-detalle-habilidad">
+                <h2 id="titulo-certificado-ingles">Documento de inglés</h2>
+                <p class="introduccion-documento">Diploma del curso de Inglés Funcional.</p>
+                <object class="visor-certificado" data="Documentos/CamScanner 29-10-2026 17.50.pdf" type="application/pdf" aria-label="Diploma de inglés">
+                    <p>Tu navegador no puede mostrar el PDF aquí.
+                        <a href="Documentos/CamScanner 29-10-2026 17.50.pdf" target="_blank" rel="noopener noreferrer">Abrir PDF en otra pestaña</a>
+                    </p>
+                </object>
+                <a class="btn-tarjeta" href="Documentos/CamScanner 29-10-2026 17.50.pdf" target="_blank" rel="noopener noreferrer">Abrir PDF aparte</a>
+            </div>
+    </div>
+    <div id="curso-figma" class="ventana-acerca ventana-habilidad" popover="auto" role="dialog" aria-labelledby="titulo-curso-figma">
+        <header class="cabecera-ventana">
+            <p>Curso de Figma</p>
+            <button type="button" class="cerrar-ventana" popovertarget="curso-figma" popovertargetaction="hide" aria-label="Cerrar curso de figma" autofocus><span aria-hidden="true">×</span></button>
+        </header>
+<div class="contenido-detalle-habilidad">
+                <h2 id="titulo-curso-figma">Diseño con Figma</h2>
+                <p>Tome este curso para mejorar mis habilidades en el diseño</p>
+                <dl class="lista-conocimientos">
+                    <dt>Nombre del curso</dt><dd>Figma de Principio a Fin</dd>
+                    <dt>Institución o plataforma</dt><dd>Tecnológico Nacional De México</dd>
+                    <dt>Fecha de realización</dt><dd>Semansanta pasada</dd>
+                    <dt>Lo que aprendí</dt><dd>Aprendí a realizar proyectos en Fogma, con transiciones, además de tener en cuenta la plantilla, colores, tipografía, 
+                        y los iconos a utilizar
+                    </dd>
+                </dl>
+            </div>
+    </div>
+</body>
+</html>

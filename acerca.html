@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Currículum digital de Sergio Manrique: perfil, formación, habilidades y portafolio.">
+    <title>Acerca de mí</title>
+    <link rel="stylesheet" href="CSS/fontawesome/css/all.min.css">
+    <link rel="stylesheet" href="CSS/Estilos.css">
+</head>
+<body class="vista-acerca">
+    <a class="saltar-contenido" href="#contenido">Saltar al contenido</a>
+    <div class="pagina">
+
+        <div class="contenedor-principal">
+            <nav class="menu-lateral" aria-label="Navegación principal">
+                <a class="btn-menu" href="index.html"><i class="fa-solid fa-house" aria-hidden="true"></i><span>Inicio</span></a>
+                <a class="btn-menu activo" href="acerca.html" aria-current="page"><i class="fa-solid fa-user" aria-hidden="true"></i><span>Acerca de mí</span></a>
+                <a class="btn-menu" href="formacion.html"><i class="fa-solid fa-graduation-cap" aria-hidden="true"></i><span>Formación</span></a>
+                <a class="btn-menu" href="habilidades.html"><i class="fa-solid fa-gear" aria-hidden="true"></i><span>Habilidades</span></a>
+                <a class="btn-menu" href="portafolio.html"><i class="fa-solid fa-briefcase" aria-hidden="true"></i><span>Portafolio</span></a>
+            </nav>
+            <main id="contenido" class="acerca-contenido">
+                <h1 class="solo-lectores">Acerca de mí</h1>
+                <div class="tarjetas-acerca">
+                    <article class="tarjeta">
+                        <div class="espacio-imagen">
+                           <img src="Imagenes/Perfil.jpg" width="320" height="210">
+                        </div>
+                        <div class="contenido-tarjeta">
+                            <h2>Perfil profesional</h2>
+                            <p>Conoce mi formación, mis competencias y mi enfoque profesional.</p>
+                            <button type="button" class="btn-tarjeta" popovertarget="perfil-profesional">Ver perfil</button>
+                        </div>
+                    </article>
+                    <article class="tarjeta">
+                        <div class="espacio-imagen">
+                          <img src="Imagenes/Redes.jpg" width="320" height="210">
+                        </div>
+                        <div class="contenido-tarjeta">
+                            <h2>Objetivos</h2>
+                            <p>Las metas que guían mi desarrollo en bases de datos, redes y software.</p>
+                            <button type="button" class="btn-tarjeta" popovertarget="objetivos">Ver objetivos</button>
+                        </div>
+                    </article>
+                    <article class="tarjeta">
+                        <div class="espacio-imagen">
+                            <img src="Imagenes/Interes.jpg" width="320" height="210">
+                        </div>
+                        <div class="contenido-tarjeta">
+                            <h2>Intereses</h2>
+                            <p>Mis intereses en la estructuración de datos, las redes y el análisis de sistemas.</p>
+                            <button type="button" class="btn-tarjeta" popovertarget="intereses">Ver intereses</button>
+                        </div>
+                    </article>
+                    <article class="tarjeta">
+                        <div class="espacio-imagen">
+                           <img src="Imagenes/Cocteles.jpg" width="320" height="210">
+                        </div>
+                        <div class="contenido-tarjeta">
+                            <h2>Pasatiempos</h2>
+                            <p>La lectura de misterio, los videojuegos y la coctelería fuera del código.</p>
+                            <button type="button" class="btn-tarjeta" popovertarget="pasatiempos">Ver pasatiempos</button>
+                        </div>
+                    </article>
+                    <article class="tarjeta">
+                        <div class="espacio-imagen">
+                           <img src="Imagenes/Detalle.jpg" width="320" height="210">
+                        </div>
+                        <div class="contenido-tarjeta">
+                            <h2>Habilidades</h2>
+                            <p>Calma, atención al detalle y trabajo en equipo para resolver imprevistos.</p>
+                            <button type="button" class="btn-tarjeta" popovertarget="habilidades-personales">Ver habilidades</button>
+                        </div>
+                    </article>
+                </div>
+            </main>
+        </div>
+    </div>
+
+    
+    <div id="perfil-profesional" class="ventana-acerca" popover="auto" role="dialog" aria-labelledby="titulo-perfil-profesional">
+        <header class="cabecera-ventana">
+            <p>Sergio Manrique Ambriz</p>
+            <button type="button" class="cerrar-ventana" popovertarget="perfil-profesional" popovertargetaction="hide" aria-label="Cerrar perfil profesional" autofocus><span aria-hidden="true">×</span></button>
+        </header>
+        <div class="cuerpo-ventana">
+            <div class="columna-ventana-imagen">
+                <div class="espacio-imagen">
+                    <img src="Imagenes/Perfil.jpg" width="320" height="210">
+                </div>
+                <h3>Competencias</h3>
+                <ul>
+                    <li>Desarrollo en Java.</li>
+                    <li>Administración de PostgreSQL.</li>
+                    <li>Configuración de redes (CISCO).</li>
+                    <li>Desarrollo de interfaces.</li>
+                    <li>Trabajo en equipo y atención.</li>
+                </ul>
+            </div>
+            <div class="texto-ventana">
+                <h2 id="titulo-perfil-profesional">Perfil profesional</h2>
+                <p>Estudiante de Ingeniería en Sistemas Computacionales en el TecNM Campus Morelia, enfocado en el ámbito de la seguridad y las redes, así como en la resolución de problemas lógicos. Combino la rigurosidad técnica de la ingeniería con la adaptabilidad del trato directo al público.</p>
+                <h3>Trayectoria y enfoque</h3>
+                <p>He desarrollado proyectos académicos enfocados en la arquitectura de software, bases de datos y la creación de aplicaciones funcionales con interfaces gráficas. Mi experiencia laboral como bartender ha fortalecido mi capacidad para trabajar bajo presión, resolver problemas en tiempo real y colaborar de manera eficiente en equipo, habilidades que aplico directamente en el desarrollo de soluciones lógicas.</p>
+            </div>
+        </div>
+    </div>
+    <div id="objetivos" class="ventana-acerca" popover="auto" role="dialog" aria-labelledby="titulo-objetivos">
+        <header class="cabecera-ventana">
+            <p>Objetivos</p>
+            <button type="button" class="cerrar-ventana" popovertarget="objetivos" popovertargetaction="hide" aria-label="Cerrar objetivos" autofocus><span aria-hidden="true">×</span></button>
+        </header>
+        <div class="cuerpo-ventana">
+            <div class="columna-ventana-imagen">
+                <div class="espacio-imagen">
+                    <img src="Imagenes/CCNA.jpg" width="320" height="210">
+                </div>
+            </div>
+            <div class="texto-ventana">
+                <h2 id="titulo-objetivos">Metas profesionales</h2>
+                <p>Mi objetivo es consolidarme como un administrador de bases de datos o de redes altamente capaz. Busco escalar desde aplicaciones locales y gestores de escritorio hasta infraestructuras complejas, siempre aportando soluciones de software que optimicen procesos y brinden un valor a los usuarios.</p>
+            </div>
+        </div>
+    </div>
+    <div id="intereses" class="ventana-acerca" popover="auto" role="dialog" aria-labelledby="titulo-intereses">
+        <header class="cabecera-ventana">
+            <p>Intereses</p>
+            <button type="button" class="cerrar-ventana" popovertarget="intereses" popovertargetaction="hide" aria-label="Cerrar intereses" autofocus><span aria-hidden="true">×</span></button>
+        </header>
+        <div class="cuerpo-ventana">
+            <div class="columna-ventana-imagen">
+                <div class="espacio-imagen">
+                    <img src="Imagenes/SQL.png" width="320" height="210">
+                </div>
+                <h3>Competencias</h3>
+                <ul>
+                    <li>Administración de bases de datos (PostgreSQL).</li>
+                    <li>Topologías y redes (Cisco Packet Tracer).</li>
+                </ul>
+            </div>
+            <div class="texto-ventana">
+                <h2 id="titulo-intereses">Intereses técnicos</h2>
+                <p>Me apasiona la estructuración eficiente de datos y el análisis de sistemas. Disfruto diseñando bases de datos robustas, configurando redes seguras para arquitecturas confiables y programando interfaces web y de escritorio que ofrezcan una excelente experiencia de usuario bajo entornos seguros.</p>
+            </div>
+        </div>
+    </div>
+    <div id="pasatiempos" class="ventana-acerca" popover="auto" role="dialog" aria-labelledby="titulo-pasatiempos">
+        <header class="cabecera-ventana">
+            <p>Pasatiempos</p>
+            <button type="button" class="cerrar-ventana" popovertarget="pasatiempos" popovertargetaction="hide" aria-label="Cerrar pasatiempos" autofocus><span aria-hidden="true">×</span></button>
+        </header>
+        <div class="cuerpo-ventana">
+            <div class="columna-ventana-imagen">
+                <div class="espacio-imagen">
+                    <img src="Imagenes/Cocteles.jpg" width="320" height="210">
+                </div>
+                <h3>Actividades</h3>
+                <ul>
+                    <li>Coctelería.</li>
+                    <li>Deportes.</li>
+                </ul>
+            </div>
+            <div class="texto-ventana">
+                <h2 id="titulo-pasatiempos">Pasatiempos</h2>
+                <p>Fuera del código, encuentro estrategia y relajación leyendo literatura de misterio clásico como Agatha Christie y textos de estrategia de Robert Greene. Mantengo mi energía y disciplina practicando deportes variados, y canalizo mi creatividad detrás de la barra, donde la mixología me permite experimentar y perfeccionar la atención al detalle.</p>
+            </div>
+        </div>
+    </div>
+    <div id="habilidades-personales" class="ventana-acerca" popover="auto" role="dialog" aria-labelledby="titulo-habilidades-personales">
+        <header class="cabecera-ventana">
+            <p>Habilidades</p>
+            <button type="button" class="cerrar-ventana" popovertarget="habilidades-personales" popovertargetaction="hide" aria-label="Cerrar habilidades" autofocus><span aria-hidden="true">×</span></button>
+        </header>
+        <div class="cuerpo-ventana">
+            <div class="columna-ventana-imagen">
+                <div class="espacio-imagen">
+                    <img src="Imagenes/Cocteles.jpg" width="320" height="210">
+                </div>
+            </div>
+            <div class="texto-ventana">
+                <h2 id="titulo-habilidades-personales">Habilidades blandas</h2>
+                <p>Mi experiencia como bartender me ha enseñado a mantener la calma y la eficiencia en momentos de alta demanda. Sé escuchar a los clientes para entender sus necesidades exactas, coordinarme rápidamente con mi equipo y resolver imprevistos al instante; competencias que transfiero directamente a la gestión de proyectos tecnológicos.</p>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
