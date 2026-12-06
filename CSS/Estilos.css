@@ -238,6 +238,7 @@ button:focus-visible { outline: 3px solid #fff; outline-offset: 4px; }
 .texto-inicio > .etiqueta { color: #ffb900; }
 .texto-inicio h1 { margin: 0 0 18px; font-size: clamp(30px, 3.5vw, 44px); line-height: 1.2; letter-spacing: -1px; }
 .introduccion-inicio { color: #bbb; font-size: 14px; line-height: 1.8; margin: 0 0 24px; }
+.acciones-inicio { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; }
 .foto-inicio { width: 175px; flex-shrink: 0; }
 .foto-inicio img { aspect-ratio: 1; object-fit: cover; }
 .accesos-inicio { display: flex; gap: 24px; margin-top: 30px; }
