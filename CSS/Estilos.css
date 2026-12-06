@@ -11,7 +11,7 @@ a { color: inherit; }
 .texto-banner > p:last-of-type { margin: 0 0 24px; font-size: 15px; line-height: 1.6; }
 .btn-portada { display: inline-flex; align-items: center; gap: 24px; border: 1px solid #21171b; padding: 10px 16px; text-decoration: none; font-size: 12px; font-weight: bold; }
 .btn-portada:hover { background: #21171b; color: #fff; }
-.contenedor-principal { display: flex; align-items: flex-start; gap: 34px; padding: 30px 18px 65px; min-height: 390px; background: #000; }
+.contenedor-principal { width: 100%; max-width: 1200px; margin-inline: auto; display: flex; align-items: flex-start; gap: 34px; padding: 30px 18px 65px; min-height: 390px; background: #000; }
 .menu-lateral { display: flex; flex-direction: column; gap: 25px; width: 180px; flex-shrink: 0; }
 .btn-menu { display: flex; align-items: center; gap: 12px; min-height: 37px; padding: 6px 13px; background: #ff8700; color: #111; border: 2px solid transparent; border-radius: 25px; text-decoration: none; transition: background-color .2s, transform .2s; }
 .btn-menu span { flex: 1; text-align: center; font-family: 'Segoe Print', 'Brush Script MT', cursive; font-size: 16px; font-weight: bold; }
@@ -201,7 +201,7 @@ button:focus-visible { outline: 3px solid #fff; outline-offset: 4px; }
 .vista-portafolio .menu-lateral { padding-top: 6px; }
 .vista-portafolio .btn-menu:not(.activo) { background: #65401b; color: #eee; }
 .vista-portafolio .btn-menu:not(.activo):hover { background: #d47716; color: #111; }
-.portafolio-contenido { flex: 1; min-width: 0; max-width: 780px; }
+.portafolio-contenido { flex: 1; min-width: 0; max-width: 780px; margin-inline: auto; display: flex; flex-direction: column; gap: 28px; }
 .portafolio-contenido > .etiqueta { color: #ffb900; }
 .portafolio-contenido > h1 { margin: 0 0 14px; font-size: clamp(30px, 4vw, 44px); letter-spacing: -1px; }
 .introduccion-portafolio { color: #bbb; font-size: 14px; line-height: 1.8; margin: 0 0 32px; }
